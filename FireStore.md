@@ -7,13 +7,15 @@
   * 스프링 부트 를 사용하여 테스트 하였습니다.
   * 구글 계정과 연동되어 사용되므로 주의가 필요합니다.(과금 , 설정)
   * 간단한 테스트 여서 서비스 계정 인증 파일을 로컬에 놓고 테스트 하였습니다.
-
     실제 개발시에는 좀 더 보안성을 높이는 방안을 사용
+
 * Reference
   * https://firebase.google.com/docs?authuser=0&hl=ko
+
 * Pre Preparation
   * springBoot 3.x project
   * 구글 계정
+
 * Practice
   * build.gradle : 파이어베이스 SDK
     * implementation 'com.google.firebase:firebase-admin:9.4.0'
@@ -22,7 +24,7 @@
       firebase:\
       firestore:\
       project-id: "soulchild81-c55b2"
-  * firebase-service-account.json : 구글 서비스 계정을 받아서 로컬에 embed \*
+  * firebase-service-account.json : 구글 서비스 계정을 받아서 로컬에 embed
 <img width="411" height="274" alt="스크린샷_2025-11-24_오후_1 11 37" src="https://github.com/user-attachments/assets/c23a0947-e0b7-4902-a009-8ceee4a2c9b5" />
 
    
